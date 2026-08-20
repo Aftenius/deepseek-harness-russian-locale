@@ -84,6 +84,72 @@ export const en: Record<AgentPresetSettingsKey, string> = {
   deleting: 'Deleting…',
 }
 
+/** Russian copy. */
+export const ru: Record<AgentPresetSettingsKey, string> = {
+  title: 'Пресет agent',
+  description: 'Применяется к сессиям, которые вы начнёте после этого. Работающие сессии сохраняют пресет, с которым были запущены.',
+  loading: 'Загрузка пресетов…',
+  error: 'Не удалось загрузить пресеты agent.',
+  userTrust: 'Свой',
+  seatHint: 'Пресет agent для сессии, которую вы собираетесь начать',
+  headerHint: 'Пресет agent, в котором работает эта сессия; зафиксирован при запуске',
+  nav: 'Пресеты agent',
+  sectionIntro:
+    'Пресет — это композиция плагинов, в которой работает agent сессии: его инструменты, промпт и возможности. '
+    + 'Дублируйте существующий пресет и сделайте его своим или попросите agent составить его за вас в режиме Creator.',
+  builtIn: 'Встроенные',
+  setDefault: 'Сделать стандартным',
+  view: 'Просмотр',
+  presetStandardName: 'Стандартный режим',
+  presetStandardDescription:
+    'Полноценный coding agent: редактирование файлов, shell, поиск по файлам и в вебе, skills, планирование, цели, субагенты и workflow.',
+  presetCodeName: 'Режим PTC',
+  presetCodeDescription:
+    'Все возможности стандартного режима, инструменты доступны через Code Mode SDK, чтобы модель могла объединять многошаговые операции в одной программе на TypeScript.',
+  presetMinimalName: 'Минимальный режим',
+  presetMinimalDescription:
+    'Coding agent из двух инструментов: постоянный bash и str_replace_editor.',
+  presetCordisName: 'Режим Creator',
+  presetCordisDescription:
+    'Создан для разработки собственных пресетов agent: все возможности стандартного режима плюс инспекция рантайма, эксперименты с плагинами и рекомендации по созданию пресетов.',
+  duplicate: 'Дублировать',
+  duplicateUnavailable: 'В этой установке нет каталога пресетов для записи',
+  delete: 'Удалить',
+  presetId: 'Идентификатор',
+  presetIdPlaceholder: 'my-agent',
+  displayName: 'Название',
+  displayNamePlaceholder: 'Показывается в списке; по умолчанию — идентификатор',
+  inUse: 'Используется',
+  builtInGroup: 'Встроенные',
+  customGroup: 'Свои',
+  noDescription: 'Без описания.',
+  brokenBadge: 'Не удалось загрузить',
+  brokenNoCopy: 'Пресет, который не удалось загрузить, нельзя дублировать',
+  copyOf: 'Копия с',
+  composition: 'Композиция (agent.cordis.yml)',
+  cancel: 'Отмена',
+  close: 'Закрыть',
+  retry: 'Повторить',
+  copyTitle: 'Дублировать пресет',
+  copyIntro:
+    'Пресет целиком копируется на этой машине. Идентификатор становится именем каталога, и позже его нельзя изменить; '
+    + 'всё остальное редактируется в файлах самого пресета.',
+  create: 'Создать',
+  creating: 'Создание…',
+  creatorDraft: 'Составить свой пресет с помощью режима Creator',
+  openLocation: 'Открыть папку',
+  showLocation: 'Показать расположение',
+  revealedPathLabel: 'Файлы пресета:',
+  idRequired: 'Укажите идентификатор пресета.',
+  idInvalid: 'Используйте строчные буквы, цифры и дефисы, начиная с буквы или цифры.',
+  idTaken: 'Пресет с таким идентификатором уже существует.',
+  deleteTitle: 'Удалить этот пресет?',
+  deleteDescription:
+    'Каталог пресета будет удалён. Сессии, уже работающие на нём, продолжат работу; новые сессии не смогут его выбрать.',
+  deleteConfirm: 'Удалить',
+  deleting: 'Удаление…',
+}
+
 /** Simplified Chinese copy. */
 export const zh: Record<AgentPresetSettingsKey, string> = {
   title: 'Agent 预设',

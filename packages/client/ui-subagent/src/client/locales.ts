@@ -79,5 +79,42 @@ export const en: Record<SubagentKey, string> = {
   'readonly.body': 'The parent session is offline; reopen it to continue sending messages.',
 }
 
+/** Russian dictionary, key-identical to the Chinese source of truth. */
+export const ru: Record<SubagentKey, string> = {
+  'diagnostic.corrupt': 'повреждённая запись сессии',
+  'diagnostic.unsupported': 'неподдерживаемая версия записи subagent',
+  'diagnostic.unavailable': 'запись сессии временно недоступна',
+  'duration.seconds': '{seconds} с',
+  'duration.minutes': '{minutes} мин {seconds} с',
+  'duration.hours': '{hours} ч {minutes} мин {seconds} с',
+  'duration.days': '{days} д',
+  'duration.daysHours': '{days} д {hours} ч',
+  'duration.months': '~{months} мес',
+  'duration.monthsDays': '~{months} мес {days} д',
+  'duration.years': '~{years} г',
+  'duration.yearsMonths': '~{years} г {months} мес',
+  'duration.exactDays': '{days} д {hours} ч {minutes} мин {seconds} с',
+  'duration.exactTitle': 'Общее активное время: {duration}',
+  'loading.label': 'Загрузка subagents…',
+  'loading.aria': 'Загрузка subagents',
+  'load.error': 'Не удалось загрузить subagents',
+  'retry': 'Повторить',
+  'mode.oneShot': 'одноразовый',
+  'mode.continuable': 'продолжаемый',
+  'activity.running': 'выполняется',
+  'activity.inactive': 'не выполняется',
+  'branch.collapse': 'Свернуть вложенные subagents {label}',
+  'branch.expand': 'Развернуть вложенные subagents {label}',
+  'count.total.one': '{count} subagent',
+  'count.total.other': '{count} subagents',
+  'count.running.one': '{count} subagent выполняется',
+  'count.running.other': '{count} subagents выполняются',
+  'tree.aria': 'Сессии subagents',
+  'readonly.oneShot.title': 'Запись одноразового subagent',
+  'readonly.title': 'Этот subagent временно только для чтения',
+  'readonly.oneShot.body': 'Одноразовые задачи не принимают последующие сообщения; полную запись выполнения можно посмотреть здесь.',
+  'readonly.body': 'Родительская сессия сейчас не в сети; откройте её заново, чтобы продолжить отправку сообщений.',
+}
+
 /** Key domain of the `subagent` namespace (zh is the source of truth). */
 export type SubagentKey = keyof typeof zh

@@ -138,6 +138,13 @@ describe('apply', () => {
           'row.instructions': 'Instructions',
           'menu.userOnly': 'user-only',
         },
+        ru: {
+          'row.running': 'Загрузка skill',
+          'row.failed': 'Не удалось загрузить skill',
+          'row.stopped': 'Загрузка skill остановлена',
+          'row.instructions': 'Инструкции',
+          'menu.userOnly': 'только пользователь',
+        },
       },
     }])
   })

@@ -53,6 +53,47 @@ export const en: Record<PluginsSettingsLocaleKey, string> = {
   webSearchMaxUsesHint: 'How many times one request may search before it must answer.',
 }
 
+/** Russian copy. */
+export const ru: Record<PluginsSettingsLocaleKey, string> = {
+  nav: 'Плагины',
+  title: 'Плагины',
+  intro: 'Настройка и просмотр плагинов, установленных в этом развертывании.',
+  tabs: 'Разделы плагинов',
+  configurableTab: 'Конфигурация плагинов',
+  empty: 'В этом развертывании нет настроек плагинов.',
+  overridden: 'Переопределено',
+  reset: 'Сбросить к значениям по умолчанию',
+  readOnly: 'В этом развертывании настройки доступны только для чтения.',
+  expand: 'Показать настройки',
+  collapse: 'Скрыть настройки',
+  save: 'Сохранить',
+  saving: 'Сохранение…',
+  discard: 'Отменить',
+  unsaved: 'Не сохранено',
+  saveFailed: 'Развертывание не приняло эти значения; они оставлены для исправления.',
+  invalidNumber: 'Введите число или оставьте поле пустым, чтобы использовать значение по умолчанию.',
+  bashTitle: 'Shell',
+  bashDescription: 'Ограничивает каждую команду, которую запускает agent.',
+  bashTimeoutMs: 'Тайм-аут команды (мс)',
+  bashTimeoutMsHint: 'Как долго может выполняться одна команда, прежде чем будет завершена.',
+  bashMaxOutputBytes: 'Лимит вывода на поток (байт)',
+  bashMaxOutputBytesHint: 'Вывод сверх лимита сохраняется во временный файл, а не теряется.',
+  agentLoopTitle: 'Agent цикл',
+  agentLoopDescription: 'Как agent распределяет вызовы инструментов.',
+  agentLoopMaxParallel: 'Параллельные вызовы инструментов',
+  agentLoopMaxParallelHint: 'Верхний предел количества параллельных безопасных вызовов, выполняемых одновременно в пределах одного шага.',
+  webSearchTitle: 'Веб-поиск',
+  webSearchDescription: 'Поисковый провайдер DeepSeek.',
+  webSearchApiKey: 'Ключ API',
+  webSearchApiKeyHint: 'Хранится вне файла настроек. Оставьте поле пустым, чтобы сохранить текущий ключ.',
+  webSearchApiKeySet: 'Ключ настроен.',
+  webSearchApiKeyUnset: 'Ключ не настроен; поиск недоступен, пока ключ не будет задан.',
+  webSearchBaseUrl: 'Адрес API',
+  webSearchBaseUrlHint: 'Оставьте поле пустым, чтобы использовать значение провайдера по умолчанию.',
+  webSearchMaxUses: 'Макс. поисков за запрос',
+  webSearchMaxUsesHint: 'Сколько раз один запрос может выполнять поиск, прежде чем должен ответить.',
+}
+
 /** Simplified Chinese copy. */
 export const zh: Record<PluginsSettingsLocaleKey, string> = {
   nav: '插件',
