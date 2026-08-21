@@ -10,7 +10,7 @@ Status: implemented
 
 ## 决策
 
-新增 `ru` 作为第三种一等内置语言，扩展[客户端文案 rollout note](../architecture/2026-07-30-client-locale-full-rollout.md) 确立的规范：
+新增 `ru` 作为第三种一等内置语言，扩展[客户端文案 rollout note](../architecture/2026-07-30-client-locale-full-rollout.zh.md) 确立的规范：
 
 - `packages/client/locale` 在 `LOCALE_IDS`、`LOCALES`（`label: 'Русский'`）与 `DOCUMENT_LANGUAGE`（`ru`）中加入 `'ru'`，并为 `common` 与 `settings.locale` 命名空间注册 `ru` 字典。
 - 每个 feature 命名空间（`conversation`、`sidebar`、`workspace`、`settings.*`、`model`、`job`、`goal`、`skill`、`subagent`、`cordis`、`session-log-export` 等）新增 `export const ru`，按 `zh` 键集与顺序镜像，并把类型化的 `register(ns, { zh, en })` 改为 `{ zh, en, ru }`。

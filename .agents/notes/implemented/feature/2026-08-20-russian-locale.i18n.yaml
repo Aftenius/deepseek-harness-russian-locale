@@ -3,4 +3,4 @@
 # after editing either side, bring the other along and re-record with:
 #   pnpm run verify-translation-pairing --write .agents/notes/implemented/feature/2026-08-20-russian-locale.md
 2026-08-20-russian-locale.md: 88cbcda636d508cc95433f8dba3bcd246860518c
-2026-08-20-russian-locale.zh.md: 3664eec6e8688547b5bfd03109c10593a64071b0
+2026-08-20-russian-locale.zh.md: c97d0d18da5fa080ce8c18f64e7e684fcfe3f4b7
