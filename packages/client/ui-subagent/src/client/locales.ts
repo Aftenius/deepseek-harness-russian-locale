@@ -109,6 +109,7 @@ export const ru: Record<SubagentKey, string> = {
   'count.total.other': '{count} subagents',
   'count.running.one': '{count} subagent выполняется',
   'count.running.other': '{count} subagents выполняются',
+  'switcher.aria': 'Переключить subagent: {title}',
   'tree.aria': 'Сессии subagents',
   'readonly.oneShot.title': 'Запись одноразового subagent',
   'readonly.title': 'Этот subagent временно только для чтения',
